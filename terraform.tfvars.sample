@@ -1,0 +1,4 @@
+org_id          = "<YOUR-ORG-ID>"
+billing_account = "<YOUR-BILLING-ACCOUNT-ID>"
+
+notification_channel = "<YOUR-GOOGLE-EMAIL>"
